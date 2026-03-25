@@ -8,9 +8,9 @@ INSTALL_DIR="$HOME/.local/bin"
 
 mkdir -p "$INSTALL_DIR"
 
-# Symlink the script
-ln -sf "$SCRIPT_DIR/bin/jv" "$INSTALL_DIR/jv"
-chmod +x "$SCRIPT_DIR/bin/jv"
+# Copy the script
+cp -f "$SCRIPT_DIR/bin/jv" "$INSTALL_DIR/jv"
+chmod +x "$INSTALL_DIR/jv"
 
 echo "✓ Installed jv → $INSTALL_DIR/jv"
 
